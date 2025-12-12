@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patio & Trash Tracker</title>
+
+    <!-- Makes the app scale properly on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Phone UI theme color -->
+    <meta name="theme-color" content="#1976d2">
+
+    <!-- CSS for layout -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- This is the IMPORTANT line that connects your app to manifest.json -->
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Patio & Trash Tracker</h1>
+
+    <!-- TIME CONTROLS -->
+    <div class="time-row">
+        <label class="time-label">
+            <input type="checkbox" id="useCustomTime">
+            Use custom time
+        </label>
+        <input type="datetime-local" id="customTimeInput">
+    </div>
+
+
+    <!-- PATIO SECTION -->
+    <h2 class="section-title">Patio Tracker</h2>
+
+    <div class="context-row">
+
+        <div class="field">
+            <label for="purposeSelect">Purpose</label>
+            <select id="purposeSelect">
+                <option value="smoke">Smoke</option>
+                <option value="chill">Chill</option>
+                <option value="phone-call">Phone call</option>
+                <option value="check-weather">Check weather</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="weatherSelect">Weather</label>
+            <select id="weatherSelect">
+                <option value="unknown">Unknown</option>
+                <option value="sunny">Sunny</option>
+                <option value="partly-sunny">Partly Sunny</option>
+                <option value="cloudy">Cloudy</option>
+                <option value="overcast">Overcast</option>
+                <option value="rainy">Rainy</option>
+                <option value="heavy-rain">Heavy Rain</option>
+                <option value="snowy">Snowy</option>
+                <option value="heavy-snow">Heavy Snow</option>
+                <option value="windy">Windy</option>
+                <option value="storm">Storm</option>
+                <option value="thunderstorm">Thunderstorm</option>
+                <option value="fog">Fog</option>
+                <option value="mist">Mist</option>
+                <option value="humid">Humid</option>
+                <option value="freezing">Freezing</option>
+                <option value="hot">Hot</option>
+                <option value="cold">Cold</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="field note-field">
+        <label for="noteInput">Optional note</label>
+        <input id="noteInput" type="text" placeholder="e.g. quick break, talked to mom">
+    </div>
+
+    <div class="button-row">
+        <button id="logAutoBtn">Quick Log (Auto Day/Night)</button>
+        <button id="logDayBtn">Log Day Visit</button>
+        <button id="logNightBtn">Log After-Hours Visit</button>
+    </div>
+
+    <div id="stats" class="panel"></div>
+    <div id="history" class="panel"></div>
+
+    <hr>
+
+
+    <!-- TRASH SECTION -->
+    <h2 class="section-title">Trash Tracker</h2>
+
+    <div class="trash-row">
+
+        <div class="field">
+            <label for="trashTypeSelect">Trash type</label>
+            <select id="trashTypeSelect">
+                <option value="kitchen">Kitchen</option>
+                <option value="bathroom">Bathroom</option>
+                <option value="recycling">Recycling</option>
+                <option value="cardboard">Cardboard / boxes</option>
+                <option value="litter">Litter / pet waste</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="trashBagsInput">Bag count</label>
+            <input id="trashBagsInput" type="number" value="1" min="1" step="1">
+        </div>
+
+        <div class="field field-inline">
+            <label for="trashHeavyInput">Heavy load</label>
+            <input id="trashHeavyInput" type="checkbox">
+        </div>
+
+    </div>
+
+    <div class="field note-field">
+        <label for="trashNoteInput">Optional note</label>
+        <input id="trashNoteInput" type="text" placeholder="e.g. big cleanup, delivery boxes">
+    </div>
+
+    <div class="button-row">
+        <button id="logTrashBtn">Log Trash Run</button>
+    </div>
+
+    <div id="trashStats" class="panel"></div>
+    <div id="trashHistory" class="panel"></div>
+
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="app.js"></script>
+
+</body>
+</html>

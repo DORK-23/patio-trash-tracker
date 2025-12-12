@@ -1,0 +1,223 @@
+/* Center the app in the middle of the page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main card/container */
+.container {
+    background: #ffffff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Titles */
+h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.section-title {
+    margin-top: 16px;
+    margin-bottom: 10px;
+}
+
+/* Time controls */
+.time-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.time-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+}
+
+#customTimeInput {
+    padding: 4px 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Context row (purpose + weather) */
+.context-row,
+.trash-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.field {
+    flex: 1;
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.field-inline {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+}
+
+.field select,
+.field input[type="text"],
+.field input[type="number"] {
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.note-field {
+    margin-bottom: 14px;
+}
+
+/* Button row */
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #1976d2;
+    color: white;
+    transition: transform 0.05s ease, box-shadow 0.05s ease, background 0.1s ease;
+    white-space: nowrap;
+}
+
+button:hover {
+    background: #0f5ca5;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Special styling for patio buttons */
+#logDayBtn {
+    background: #2e7d32;
+}
+
+#logDayBtn:hover {
+    background: #205723;
+}
+
+#logNightBtn {
+    background: #4e342e;
+}
+
+#logNightBtn:hover {
+    background: #3b2621;
+}
+
+/* Panels for stats and history */
+.panel {
+    margin-top: 12px;
+    background: #fafafa;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Stats text */
+#stats p,
+#trashStats p {
+    margin: 4px 0;
+}
+
+/* History entries */
+.history-entry {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* Tags inside history line */
+.tag {
+    display: inline-block;
+    padding: 2px 6px;
+    margin-left: 4px;
+    border-radius: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.tag-day {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+.tag-night {
+    background: #eceff1;
+    color: #263238;
+}
+
+.tag-smoke {
+    background: #ffebee;
+    color: #b71c1c;
+}
+
+.tag-nosmoke {
+    background: #e3f2fd;
+    color: #0d47a1;
+}
+
+.tag-weather {
+    background: #fffde7;
+    color: #f57f17;
+}
+
+.tag-apt-in {
+    background: #e8eaf6;
+    color: #1a237e;
+}
+
+.tag-apt-after {
+    background: #fce4ec;
+    color: #880e4f;
+}
+
+/* Trash tags */
+.tag-trash-type {
+    background: #e0f7fa;
+    color: #006064;
+}
+
+.tag-trash-heavy {
+    background: #ffebee;
+    color: #b71c1c;
+}
